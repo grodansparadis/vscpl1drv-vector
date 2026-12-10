@@ -1,0 +1,19 @@
+LIBRARY fake-vxlapi
+EXPORTS
+  xlOpenDriver
+  xlCloseDriver
+  xlOpenPort
+  xlClosePort
+  xlActivateChannel
+  xlDeactivateChannel
+  xlCanSetChannelBitrate
+  xlCanSetChannelOutput
+  xlCanFdSetConfiguration
+  xlCanTransmit
+  xlCanTransmitEx
+  xlReceive
+  xlCanReceive
+  xlCanRequestChipState
+  xlGetErrorString
+  FakeGet
+  FakeSetBusStatus
