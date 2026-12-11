@@ -14,9 +14,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
   (`channel;bitrate;data-bitrate;library;queue-size`, see
   docs/configure.md).
 - The vscp submodule is replaced by CMake FetchContent.
-- The vscp submodule (vscp) points to the latest vscp master (d75d4f5c6)
 - Updated copyright (a51163c)
-- Added submodule (e263e66)
 - Moved from master repo. (0216578)
 - Initial commit (7d8155b)
 
