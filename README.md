@@ -76,7 +76,7 @@ Each has a `SHA256SUMS-<artifact>` file.
 
 ## Documentation
 
-The [docs](docs/README.md) folder (a docsify site): overview, configuration,
+Read it at <https://grodansparadis.github.io/vscpl1drv-vector/>. The [docs](docs/README.md) folder (a docsify site): overview, configuration,
 how the driver works, the CANAL API, building and testing.
 
 ## License
