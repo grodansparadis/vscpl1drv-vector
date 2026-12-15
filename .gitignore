@@ -34,3 +34,6 @@
 # Build output
 build*/
 staging/
+
+# PDF manual made locally (docs tools/make-pdf.mjs)
+/docs/vscpl1drv-vector.pdf

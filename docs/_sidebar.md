@@ -14,3 +14,5 @@
   * [CANAL specification](https://grodansparadis.github.io/vscp-doc-canal)
   * [Vector Informatik](https://www.vector.com)
   * [VSCP specification](https://grodansparadis.github.io/vscp-doc-spec)
+* [Whole manual (print)](print.md)
+* [Manual as PDF](https://github.com/grodansparadis/vscpl1drv-vector/releases/download/docs-latest/vscpl1drv-vector.pdf)
