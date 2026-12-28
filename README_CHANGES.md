@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Docs: link to the documentation at the top of the README
 - vscp library b77097bc: VSCP event dates read from JSON and XML were one month late, and the legacy JSON key `vscpObId` is read
 - Rebuilt from vscpl1drv-template on the XL Driver Library of Vector
   Informatik (vxlapi64.dll / vxlapi.dll), loaded at run time. CMake and CI

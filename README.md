@@ -4,6 +4,8 @@
 [![Windows](https://github.com/grodansparadis/vscpl1drv-vector/actions/workflows/build-windows.yml/badge.svg?branch=master)](https://github.com/grodansparadis/vscpl1drv-vector/actions/workflows/build-windows.yml?query=branch%3Amaster+is%3Asuccess)
 [![Project Status: Active](https://www.repostatus.org/badges/latest/active.svg)](https://www.repostatus.org/#active)
 
+**Documentation:** <https://grodansparadis.github.io/vscpl1drv-vector/>
+
 A VSCP Level I ([CANAL](https://grodansparadis.github.io/vscp-doc-canal))
 driver for the CAN interfaces of [Vector Informatik](https://www.vector.com)
 (VN1610, VN1630, VN1640, VN5620, VN7610, CANcaseXL, the virtual channels of
