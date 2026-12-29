@@ -133,7 +133,8 @@ jobs:
             cp "$f" "dist/$n"
           done
           ls -l dist
-          if ! ls dist/*.dll dist/*.zip >/dev/null 2>&1; then
+          # The driver: a DLL, or a zip that holds it
+          if ! compgen -G 'dist/*.dll' >/dev/null && ! compgen -G 'dist/*.zip' >/dev/null; then
             echo "::error::No driver (DLL or zip) was built"
             exit 1
           fi
