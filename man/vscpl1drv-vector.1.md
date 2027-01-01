@@ -111,6 +111,6 @@ The source code and the documentation:
 
 # COPYRIGHT
 
-Copyright 2000-2026 Åke Hedman, Grodans Paradis AB. MIT license. Vector is a
+Copyright 2000-2027 Åke Hedman, Grodans Paradis AB. MIT license. Vector is a
 trademark of Vector Informatik GmbH; this driver is not made by Vector
 Informatik.

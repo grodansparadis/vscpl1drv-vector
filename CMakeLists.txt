@@ -10,7 +10,7 @@
 #   ctest --test-dir build --output-on-failure
 #   cmake --install build
 #
-# Copyright (C) 2000-2026 Ake Hedman, Grodans Paradis AB
+# Copyright (C) 2000-2027 Ake Hedman, Grodans Paradis AB
 # SPDX-License-Identifier: MIT
 #
 

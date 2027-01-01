@@ -87,7 +87,7 @@ MIT, see [LICENSE](LICENSE). Changes are listed in
 [README_CHANGES.md](README_CHANGES.md). Vector and VN are trademarks of
 Vector Informatik GmbH; this driver is not made by Vector Informatik.
 
-Copyright (C) 2000-2026 Ake Hedman, Grodans Paradis AB.
+Copyright (C) 2000-2027 Ake Hedman, Grodans Paradis AB.
 
 ## Manual as PDF
 
